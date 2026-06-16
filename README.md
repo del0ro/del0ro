@@ -9,11 +9,6 @@
 ![NATS](https://img.shields.io/badge/NATS-1993EF?logo=nats.io&logoColor=white)
 ![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?logo=telegram&logoColor=white)
 
-### Проекты
-
-- **Event-driven Telegram CRM platform**
-  → demo repository: _soon_
-
 ### Контакты
 
 - telegram: [@vuuuutt](https://t.me/vuuuutt)
