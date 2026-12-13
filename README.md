@@ -1,5 +1,4 @@
 ## Python Backend Developer
-### Основной стек
 
 ![Stack](./stack.svg)
 
