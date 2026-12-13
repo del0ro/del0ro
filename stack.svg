@@ -1,19 +1,29 @@
-<svg viewBox="0 0 760 218" width="760" height="218" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.6" y="0.6" width="758.8" height="216.8" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
-    <text x="32" y="48" fill="#79C0FF" font-weight="600">Backend</text>
-    <text x="156" y="48" fill="#E6EDF3">Python <tspan fill="#6E7681">·</tspan> FastAPI <tspan fill="#6E7681">·</tspan> SQLAlchemy <tspan fill="#6E7681">·</tspan> Pytest</text>
+<svg viewBox="0 0 640 186" width="640" height="186" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 16.5px; }
+    .cat { fill: #79C0FF; font-weight: 600; }
+    .val { fill: #E6EDF3; }
+    .sep { fill: #6E7681; }
+    @media (prefers-color-scheme: light) {
+      .cat { fill: #0969DA; }
+      .val { fill: #1F2328; }
+      .sep { fill: #8C959F; }
+    }
+  </style>
+  <g class="t">
+    <text x="0" y="24" class="cat">Backend</text>
+    <text x="126" y="24" class="val">Python <tspan class="sep">·</tspan> FastAPI <tspan class="sep">·</tspan> SQLAlchemy <tspan class="sep">·</tspan> Pytest</text>
 
-    <text x="32" y="82" fill="#79C0FF" font-weight="600">Data &amp; MQ</text>
-    <text x="156" y="82" fill="#E6EDF3">PostgreSQL <tspan fill="#6E7681">·</tspan> Redis <tspan fill="#6E7681">·</tspan> Celery <tspan fill="#6E7681">·</tspan> NATS <tspan fill="#6E7681">·</tspan> RabbitMQ</text>
+    <text x="0" y="60" class="cat">Data &amp; MQ</text>
+    <text x="126" y="60" class="val">PostgreSQL <tspan class="sep">·</tspan> Redis <tspan class="sep">·</tspan> Celery <tspan class="sep">·</tspan> NATS <tspan class="sep">·</tspan> RabbitMQ</text>
 
-    <text x="32" y="116" fill="#79C0FF" font-weight="600">Frontend</text>
-    <text x="156" y="116" fill="#E6EDF3">React <tspan fill="#6E7681">·</tspan> TypeScript</text>
+    <text x="0" y="96" class="cat">Frontend</text>
+    <text x="126" y="96" class="val">React <tspan class="sep">·</tspan> TypeScript</text>
 
-    <text x="32" y="150" fill="#79C0FF" font-weight="600">AI Stack</text>
-    <text x="156" y="150" fill="#E6EDF3">LangGraph <tspan fill="#6E7681">·</tspan> n8n <tspan fill="#6E7681">·</tspan> MCP</text>
+    <text x="0" y="132" class="cat">AI Stack</text>
+    <text x="126" y="132" class="val">LangGraph <tspan class="sep">·</tspan> n8n <tspan class="sep">·</tspan> MCP</text>
 
-    <text x="32" y="184" fill="#79C0FF" font-weight="600">Infra</text>
-    <text x="156" y="184" fill="#E6EDF3">Docker <tspan fill="#6E7681">·</tspan> Linux <tspan fill="#6E7681">·</tspan> CI/CD <tspan fill="#6E7681">·</tspan> Nginx</text>
+    <text x="0" y="168" class="cat">Infra</text>
+    <text x="126" y="168" class="val">Docker <tspan class="sep">·</tspan> Linux <tspan class="sep">·</tspan> CI/CD <tspan class="sep">·</tspan> Nginx</text>
   </g>
 </svg>
