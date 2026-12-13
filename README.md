@@ -1,13 +1,19 @@
 ## Python Backend Developer
 ### Основной стек
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![FastStream](https://camo.githubusercontent.com/ddc0c8544f24f004433a6cea7ed45e2437e7fa42b1aab76acbcd89ae5eed019a/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d68747470732533412532462532467261772e67697468756275736572636f6e74656e742e636f6d25324661673261692532466661737473747265616d2532466d61696e253246646f6373253246646f6373253246617373657473253246696d67253246736869656c642e6a736f6e)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-1993EF?logo=nats.io&logoColor=white)
-![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?logo=telegram&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-161B22?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=DC382D)
+![Celery](https://img.shields.io/badge/Celery-161B22?style=for-the-badge&logo=celery&logoColor=37814A)
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![LLM / AI](https://img.shields.io/badge/LLM_%2F_AI-161B22?style=for-the-badge&logo=openai&logoColor=10A37F)
+![Telethon](https://img.shields.io/badge/Telethon-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4)
+![Aiogram](https://img.shields.io/badge/Aiogram-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Pytest](https://img.shields.io/badge/Pytest-161B22?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 
 ### Контакты
 
