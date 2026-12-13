@@ -8,7 +8,7 @@
 ![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=DC382D)
 ![Celery](https://img.shields.io/badge/Celery-161B22?style=for-the-badge&logo=celery&logoColor=37814A)
 ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
-![LLM / AI](https://img.shields.io/badge/LLM_%2F_AI-161B22?style=for-the-badge&logo=openai&logoColor=10A37F)
+![LLM / AI](https://img.shields.io/badge/LLM_%2F_AI-161B22?style=for-the-badge&logo=googlegemini&logoColor=10A37F)
 ![Telethon](https://img.shields.io/badge/Telethon-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4)
 ![Aiogram](https://img.shields.io/badge/Aiogram-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4)
 ![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
